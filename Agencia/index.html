@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Agência Criativa Web</title>
+    <link rel="stylesheet" href="estilos.css">
+</head>
+<body>
+
+    <header class="header">
+        <div class="header__logo">Agência Criativa Web</div>
+
+        <nav class="header__nav">
+            <ul class="header__menu">
+                <li><a class="header__link" href="#home">Home</a></li>
+                <li><a class="header__link" href="#sobre">Sobre</a></li>
+                <li><a class="header__link" href="#servicos">Serviços</a></li>
+                <li><a class="header__link" href="#depoimentos">Depoimentos</a></li>
+                <li><a class="header__link" href="#contato">Contato</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <section class="banner" id="home">
+        <img
+            class="banner__imagem"
+            src="banner.png"
+            alt="Banner da Agência">
+
+        <div class="banner__texto">
+            <h1 class="banner__titulo">
+                Transformamos ideias em experiências digitais
+            </h1>
+
+            <p class="banner__descricao">
+                Design estratégico, tecnologia e criatividade.
+            </p>
+        </div>
+    </section>
+
+    <section class="section" id="sobre">
+        <h2 class="section__title">Sobre Nós</h2>
+
+        <p class="section__text">
+            Somos uma agência especializada em design digital,
+            branding e desenvolvimento web. Nossa missão é criar
+            soluções criativas que conectem marcas e pessoas.
+        </p>
+    </section>
+
+    <section class="section" id="servicos">
+        <h2 class="section__title">Serviços</h2>
+
+        <div class="servicos__grid">
+
+            <div class="card">
+                <h3 class="card__title">Design Gráfico</h3>
+                <p class="card__text">
+                    Identidade visual e materiais promocionais.
+                </p>
+            </div>
+
+            <div class="card">
+                <h3 class="card__title">Desenvolvimento Web</h3>
+                <p class="card__text">
+                    Sites modernos e responsivos.
+                </p>
+            </div>
+
+            <div class="card">
+                <h3 class="card__title">Branding</h3>
+                <p class="card__text">
+                    Fortalecimento da presença da marca.
+                </p>
+            </div>
+
+            <div class="card">
+                <h3 class="card__title">Marketing Digital</h3>
+                <p class="card__text">
+                    Estratégias para ampliar resultados.
+                </p>
+            </div>
+
+        </div>
+    </section>
+
+    <section class="section" id="depoimentos">
+        <h2 class="section__title">Depoimentos</h2>
+
+        <div class="depoimentos">
+
+            <div class="card">
+                <p class="card__text">
+                    "Excelente trabalho e atendimento!"
+                </p>
+
+                <strong class="card__author">
+                    João Silva
+                </strong>
+            </div>
+
+            <div class="card">
+                <p class="card__text">
+                    "Nossa marca ganhou outra identidade."
+                </p>
+
+                <strong class="card__author">
+                    Maria Souza
+                </strong>
+            </div>
+
+            <div class="card">
+                <p class="card__text">
+                    "Equipe criativa e muito profissional."
+                </p>
+
+                <strong class="card__author">
+                    Pedro Oliveira
+                </strong>
+            </div>
+
+        </div>
+    </section>
+
+    <section class="section" id="contato">
+        <h2 class="section__title">Contato</h2>
+
+        <p class="section__text">
+            📍 Rua Salem Bechara, 140 - Conjunto 1601
+        </p>
+
+        <p class="section__text">
+            📞 (11) 4200-2991
+        </p>
+
+        <p class="section__text">
+            ✉ suporte@ebaconline.com.br
+        </p>
+
+        <form class="formulario">
+
+            <input
+                class="formulario__campo"
+                type="text"
+                placeholder="Seu nome"
+                required>
+
+            <input
+                class="formulario__campo"
+                type="email"
+                placeholder="Seu e-mail"
+                required>
+
+            <textarea
+                class="formulario__campo"
+                placeholder="Sua mensagem"
+                rows="5"
+                required>
+            </textarea>
+
+            <button
+                class="formulario__botao"
+                type="submit">
+                Enviar
+            </button>
+
+        </form>
+    </section>
+
+    <footer class="footer">
+        <p class="footer__text">
+            © 2026 Agência Criativa Web
+        </p>
+    </footer>
+
+</body>
+</html>
