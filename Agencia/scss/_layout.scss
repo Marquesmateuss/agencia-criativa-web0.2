@@ -1,0 +1,105 @@
+@use "variaveis" as *;
+@use "mixins" as *;
+
+.header{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+
+    padding:$esp-2 5%;
+
+    background:$cor-secundaria;
+    color:$cor-branco;
+
+    &__logo{
+        font-size:1.5rem;
+        font-weight:bold;
+    }
+
+    &__menu{
+        display:flex;
+        gap:$esp-3;
+        list-style:none;
+    }
+
+    &__link{
+        color:$cor-branco;
+        text-decoration:none;
+    }
+}
+
+.banner{
+
+    display:flex;
+    flex-direction:column;
+    align-items:center;
+
+    text-align:center;
+
+    padding:$esp-4 10%;
+
+    &__imagem{
+        width:100%;
+        max-width:700px;
+        margin-bottom:$esp-3 + .5rem;
+    }
+
+    &__titulo{
+        font-size:3rem;
+        color:$cor-secundaria;
+        margin-bottom:$esp-2;
+    }
+
+    &__descricao{
+        font-size:1.2rem;
+    }
+}
+
+.section{
+
+    padding:$esp-4 10%;
+
+    &__title{
+        color:$cor-secundaria;
+        margin-bottom:$esp-2;
+    }
+
+    &__text{
+        margin-bottom:$esp-2 / 2;
+    }
+}
+
+.footer{
+
+    padding:$esp-3;
+
+    text-align:center;
+
+    background:$cor-secundaria;
+    color:$cor-branco;
+}
+
+@media(max-width:768px){
+
+    .header{
+        flex-direction:column;
+        gap:$esp-2;
+
+        &__menu{
+            flex-direction:column;
+            text-align:center;
+        }
+    }
+
+    .banner{
+
+        &__titulo{
+            font-size:2rem;
+        }
+
+        &__descricao{
+            font-size:1rem;
+        }
+    }
+
+}

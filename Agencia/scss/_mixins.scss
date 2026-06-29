@@ -1,0 +1,20 @@
+@use "variaveis" as *;
+
+@mixin flex-center {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+@mixin botao($cor) {
+    background-color: $cor;
+    color: $cor-branco;
+    border: none;
+    border-radius: $raio;
+    cursor: pointer;
+    transition: .3s;
+
+    &:hover {
+        opacity: .9;
+    }
+}
